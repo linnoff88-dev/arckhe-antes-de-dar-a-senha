@@ -1,6 +1,6 @@
 # 🔑 Before you give your AI your password
 
-[![Before you give your AI your password](guia/assets/banner-en.jpg)](https://inematds.github.io/antes-de-dar-a-senha/guia/en/)
+[![Before you give your AI your password](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-antes-de-dar-a-senha/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,12 +8,12 @@
 
 Your AI assistant already goes into websites, remembers what you tell it and works with your login. Before you give your AI your password is a free page that tells you what you should never hand over to it. You check what you are thinking of giving and see the answer, the reason and what to do instead. If you have already handed something over, it builds the steps to take it back, from most urgent to least urgent. It is for anyone who uses ChatGPT, Claude or another assistant day to day. All you need is a browser. It does not ask for a password and does not send anything.
 
-📖 **User guide:** https://inematds.github.io/antes-de-dar-a-senha/guia/en/ · 🔑 **Page:** https://inematds.github.io/antes-de-dar-a-senha/kit/?lang=en · 🛠️ **Build from scratch:** [PLAYBOOK.en.md](PLAYBOOK.en.md)
+📖 **User guide:** https://linnoff88-dev.github.io/arckhe-antes-de-dar-a-senha/guia/en/ · 🔑 **Page:** https://linnoff88-dev.github.io/arckhe-antes-de-dar-a-senha/kit/?lang=en · 🛠️ **Build from scratch:** [PLAYBOOK.en.md](PLAYBOOK.en.md)
 
 **Prompt to paste into your AI (Claude Code or Codex):**
 
 ```text
-Read the repository https://github.com/inematds/antes-de-dar-a-senha (the README.en.md, kit/regras.js and kit/en.json).
+Read the repository https://github.com/linnoff88-dev/arckhe-antes-de-dar-a-senha (the README.en.md, kit/regras.js and kit/en.json).
 Explain to me in plain language what the page answers for each item and where each rule comes from.
 Do not ask for any password, code or card details at any point. Do not install or change anything before I say yes.
 Once I say yes, download the kit, run the tests and show that they passed.
@@ -49,7 +49,7 @@ This kit is for you to know what you should never hand over to your AI and to ta
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
-| 1 | Download | `git clone https://github.com/inematds/antes-de-dar-a-senha && cd antes-de-dar-a-senha` | 🧠 |
+| 1 | Download | `git clone https://github.com/linnoff88-dev/arckhe-antes-de-dar-a-senha && cd antes-de-dar-a-senha` | 🧠 |
 | 2 | Check | `node --test tests/regras.test.js` → 11 tests passing | ⚙️ |
 | 3 | Open | open `kit/index.html?lang=en` in the browser (no server needed) | 🧠 |
 | 4 | Change a text or item | edit `kit/pt.json` (and `en.json`, `es.json`) or `kit/regras.js`; then `node kit/juntar.js` and the tests | 🧠 |
@@ -85,4 +85,4 @@ Read on December 25, 2026, in English, except Febraban:
 
 The images in the guide are illustrations made with AI.
 
-Open content from [INEMA.CLUB](https://inema.club). License in the [LICENSE](LICENSE) file.
+Open content from [ARCKHÉ AI](https://arckhe). License in the [LICENSE](LICENSE) file.

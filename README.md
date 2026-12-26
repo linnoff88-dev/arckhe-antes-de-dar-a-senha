@@ -1,6 +1,6 @@
 # 🔑 Antes de dar a senha à sua IA
 
-[![Antes de dar a senha à sua IA](guia/assets/banner.jpg)](https://inematds.github.io/antes-de-dar-a-senha/guia/)
+[![Antes de dar a senha à sua IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-antes-de-dar-a-senha/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,12 +8,12 @@
 
 O assistente de IA já entra em sites, lembra do que você conta e trabalha com o seu login. Antes de dar a senha é uma página grátis que diz o que nunca entregar a ele. Você marca o que pensa em dar e vê a resposta, o motivo e o que fazer no lugar. Se já entregou, ela monta os passos para pegar de volta, do mais urgente ao menos urgente. Serve para quem usa ChatGPT, Claude ou outro assistente no dia a dia. Precisa só de um navegador. Não pede senha e não envia nada.
 
-📖 **Guia de uso:** https://inematds.github.io/antes-de-dar-a-senha/guia/ · 🔑 **Página:** https://inematds.github.io/antes-de-dar-a-senha/kit/ · 🛠️ **Construir do zero:** [PLAYBOOK.md](PLAYBOOK.md)
+📖 **Guia de uso:** https://linnoff88-dev.github.io/arckhe-antes-de-dar-a-senha/guia/ · 🔑 **Página:** https://linnoff88-dev.github.io/arckhe-antes-de-dar-a-senha/kit/ · 🛠️ **Construir do zero:** [PLAYBOOK.md](PLAYBOOK.md)
 
 **Pedido para colar na sua IA (Claude Code ou Codex):**
 
 ```text
-Leia o repositório https://github.com/inematds/antes-de-dar-a-senha (o README, kit/regras.js e kit/pt.json).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-antes-de-dar-a-senha (o README, kit/regras.js e kit/pt.json).
 Me explique em linguagem simples o que a página responde para cada item e de onde vem cada regra.
 Não peça nenhuma senha, código ou dado de cartão em momento algum. Não instale nem mude nada antes do meu sim.
 Com o meu sim, baixe o kit, rode os testes e mostre que passaram.
@@ -49,7 +49,7 @@ Este kit serve para você saber o que nunca entregar à sua IA e pegar de volta 
 
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
-| 1 | Baixar | `git clone https://github.com/inematds/antes-de-dar-a-senha && cd antes-de-dar-a-senha` | 🧠 |
+| 1 | Baixar | `git clone https://github.com/linnoff88-dev/arckhe-antes-de-dar-a-senha && cd antes-de-dar-a-senha` | 🧠 |
 | 2 | Conferir | `node --test tests/regras.test.js` → 11 testes passando | ⚙️ |
 | 3 | Abrir | abrir `kit/index.html` no navegador (não precisa de servidor) | 🧠 |
 | 4 | Mudar um texto ou item | editar `kit/pt.json` (e `en.json`, `es.json`) ou `kit/regras.js`; depois `node kit/juntar.js` e os testes | 🧠 |
@@ -85,4 +85,4 @@ Lidas em 25/12/2026, em inglês, menos a Febraban:
 
 As imagens do guia são ilustrações feitas com IA.
 
-Conteúdo aberto do [INEMA.CLUB](https://inema.club). Licença no arquivo [LICENSE](LICENSE).
+Conteúdo aberto do [ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-antes-de-dar-a-senha). Licença no arquivo [LICENSE](LICENSE).
